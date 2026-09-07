@@ -92,7 +92,9 @@ export default function Privacy() {
             FormSubmit
           </a>
           , a form-to-email relay. FormSubmit passes the message on and receives
-          nothing beyond what is listed above.
+          nothing beyond what is listed above; under its own privacy terms it
+          processes a submission only to deliver that email and does not use it
+          for any other purpose.
         </p>
 
         <p>
