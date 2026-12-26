@@ -25,9 +25,9 @@ export default function Privacy() {
         <div className="callout" data-reveal>
           <p>
             <strong>The short version.</strong> Multiverse has no account, no
-            analytics, no advertising and no tracking. Nothing is transmitted
-            anywhere unless you send a bug report from inside the app or agree to
-            automatic error reports. Everything else — your clones, their data, and your app-lock PIN —
+            analytics, no advertising and no tracking. It sends two things: the
+            bug reports you write, and automatic error reports, which you can
+            turn off. Everything else — your clones, their data, and your app-lock PIN —
             stays on your device.
           </p>
         </div>
@@ -36,8 +36,8 @@ export default function Privacy() {
 
         <p>
           Two features can transmit something: the bug reports you write, and
-          automatic error reports. Both are your choice. If you use neither,
-          Multiverse sends nothing at all.
+          automatic error reports, which are on unless you turn them off. With
+          those off and no bug report sent, Multiverse sends nothing at all.
         </p>
 
         <h3 data-reveal>Bug reports and feedback you write</h3>
@@ -110,13 +110,14 @@ export default function Privacy() {
           cloned apps.
         </p>
 
-        <h3 data-reveal>Automatic error reports, if you agree</h3>
+        <h3 data-reveal>Automatic error reports</h3>
 
         <p>
-          In versions that have this feature, Multiverse asks once whether it may
-          send a report when something goes wrong. Nothing is collected before you
-          agree, and you can change your answer at any time under{' '}
-          <strong>Settings → Send error reports</strong>. A report includes:
+          In versions that have this feature, Multiverse sends a report by itself
+          when something goes wrong. The introduction says so before you start,
+          and nothing is sent until you continue past it. You can turn this off at any time under{' '}
+          <strong>Settings → Send error reports</strong>; that also deletes
+          reports still waiting on your phone. A report includes:
         </p>
 
         <ul>
@@ -280,7 +281,7 @@ export default function Privacy() {
         <ul>
           <li>No user accounts and no sign-in.</li>
           <li>No analytics and no usage tracking.</li>
-          <li>No error reports unless you agree to them.</li>
+          <li>No error reports once you turn them off.</li>
           <li>No advertising and no advertising identifiers.</li>
           <li>No selling or sharing of personal information with anyone.</li>
           <li>No profile building, and no data used to train anything.</li>

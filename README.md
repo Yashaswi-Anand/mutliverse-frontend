@@ -130,8 +130,8 @@ Three things in the app that the policy specifically covers:
   is the only place the user is told — Data safety must mark this **required**.
 - Bug reports are relayed by **FormSubmit**, a third party. Data safety must
   declare data as shared with a third party.
-- Error reports go to **Firebase Crashlytics** from versionCode 11 on, only after
-  the user agrees, and name the app being cloned. Data safety must list crash
+- Error reports go to **Firebase Crashlytics** from versionCode 11 on, unless
+  the user turns them off, and name the app being cloned. Data safety must list crash
   logs, diagnostics, installed apps and device or other IDs, all **optional**.
 
 Update the "Last updated" date on any page you change.
