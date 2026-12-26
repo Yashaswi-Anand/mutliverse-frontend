@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: '%s — Multiverse',
   },
   description:
-    'Multiverse runs extra copies of an app on the same phone, each with its own storage and its own login. No account, no ads, no tracking.',
+    'Multiverse runs extra copies of an app on the same phone, each with its own storage and its own login. No account needed.',
   icons: {
     icon: '/img/favicon.png',
     apple: '/img/icon.png',

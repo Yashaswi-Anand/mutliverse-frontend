@@ -7,7 +7,7 @@ import {
   BellIcon,
   LockIcon,
   PencilIcon,
-  NoAdsIcon,
+  NoAccountIcon,
   MoonIcon,
   InfoIcon,
   SupportIcon,
@@ -78,9 +78,9 @@ export default function Home() {
               instead of &quot;App 2&quot;.
             </Tile>
 
-            <Tile icon={<NoAdsIcon />} title="No account, no ads">
-              No sign-up, no advertising, no analytics and no tracking. There is
-              nothing to log in to, because there is no server.
+            <Tile icon={<NoAccountIcon />} title="No account">
+              No sign-up. There is nothing to log in to, because there is no
+              server. The app is free and shows ads on its own screens.
             </Tile>
 
             <Tile icon={<MoonIcon />} title="Light and dark">

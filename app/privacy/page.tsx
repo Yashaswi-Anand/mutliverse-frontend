@@ -24,10 +24,10 @@ export default function Privacy() {
 
         <div className="callout" data-reveal>
           <p>
-            <strong>The short version.</strong> Multiverse has no account, no
-            analytics, no advertising and no tracking. It sends two things: the
-            bug reports you write, and automatic error reports, which you can
-            turn off. Everything else — your clones, their data, and your app-lock PIN —
+            <strong>The short version.</strong> Multiverse has no account. It
+            shows ads from Google AdMob, which collects data for them. It also
+            sends the bug reports you write, and automatic error reports, which
+            you can turn off. Everything else — your clones, their data, and your app-lock PIN —
             stays on your device.
           </p>
         </div>
@@ -35,9 +35,47 @@ export default function Privacy() {
         <h2 data-reveal>1. Information sent off your device</h2>
 
         <p>
-          Two features can transmit something: the bug reports you write, and
-          automatic error reports, which are on unless you turn them off. With
-          those off and no bug report sent, Multiverse sends nothing at all.
+          Three features can transmit something: ads, the bug reports you write,
+          and automatic error reports, which are on unless you turn them off.
+        </p>
+
+        <h3 data-reveal>Ads</h3>
+
+        <p>
+          Versions of Multiverse that show ads get them from Google AdMob. To
+          choose, show and measure ads, and to prevent fraud, Google collects and
+          uses:
+        </p>
+
+        <ul>
+          <li>your device&apos;s advertising ID and similar identifiers;</li>
+          <li>
+            your IP address, from which an approximate location can be worked out;
+          </li>
+          <li>which ads you see and tap, and how you use the ad;</li>
+          <li>
+            device and app information, and how well the app and the ads run.
+          </li>
+        </ul>
+
+        <p>
+          In the European Economic Area, the UK and Switzerland, Multiverse asks
+          for your consent first, and you can change your answer at any time under{' '}
+          <strong>Settings → Ad privacy</strong>. Anywhere, you can reset or delete
+          your advertising ID in your phone&apos;s Android settings. Google
+          explains{' '}
+          <a
+            href="https://policies.google.com/technologies/partner-sites"
+            rel="nofollow noopener"
+          >
+            how it uses this data
+          </a>
+          .
+        </p>
+
+        <p>
+          Ads appear only on Multiverse&apos;s own screens. Multiverse does not
+          give Google anything from inside the apps you clone.
         </p>
 
         <h3 data-reveal>Bug reports and feedback you write</h3>
@@ -245,8 +283,8 @@ export default function Privacy() {
               <tr>
                 <td>Internet</td>
                 <td>
-                  Cloned apps&apos; own network use, and sending bug reports and
-                  error reports
+                  Cloned apps&apos; own network use, showing ads, and sending bug
+                  reports and error reports
                 </td>
               </tr>
               <tr>
@@ -280,11 +318,16 @@ export default function Privacy() {
 
         <ul>
           <li>No user accounts and no sign-in.</li>
-          <li>No analytics and no usage tracking.</li>
+          <li>
+            No analytics or usage tracking by the developer. Google&apos;s ads
+            collect what is described in section 1.
+          </li>
           <li>No error reports once you turn them off.</li>
-          <li>No advertising and no advertising identifiers.</li>
-          <li>No selling or sharing of personal information with anyone.</li>
-          <li>No profile building, and no data used to train anything.</li>
+          <li>
+            No selling of personal information, and none shared except with the
+            services named in section 1.
+          </li>
+          <li>No profile of you built by the developer.</li>
           <li>No reading of your cloned apps&apos; contents by the developer.</li>
         </ul>
 
@@ -302,6 +345,14 @@ export default function Privacy() {
           Turning them off in Settings stops new ones from being sent.
         </p>
 
+        <p>
+          Data collected for ads is kept by Google under{' '}
+          <a href="https://policies.google.com/privacy" rel="nofollow noopener">
+            its own privacy policy
+          </a>
+          .
+        </p>
+
         <h2 data-reveal>6. Children</h2>
 
         <p>
@@ -316,8 +367,8 @@ export default function Privacy() {
           salted hash. Each clone&apos;s data lives in its own directory inside
           the app&apos;s private storage, which Android keeps separate from other
           apps. No system is perfectly secure — but the developer runs no server
-          of their own: bug reports arrive by email, and error reports are held by
-          Google Firebase.
+          of their own: bug reports arrive by email, error reports are held by
+          Google Firebase, and ad data by Google.
         </p>
 
         <h2 data-reveal>8. Changes to this policy</h2>
