@@ -26,8 +26,8 @@ export default function Privacy() {
           <p>
             <strong>The short version.</strong> Multiverse has no account, no
             analytics, no advertising and no tracking. Nothing is transmitted
-            anywhere unless you choose to send a bug report from inside the app.
-            Everything else — your clones, their data, and your app-lock PIN —
+            anywhere unless you send a bug report from inside the app or agree to
+            automatic error reports. Everything else — your clones, their data, and your app-lock PIN —
             stays on your device.
           </p>
         </div>
@@ -35,13 +35,19 @@ export default function Privacy() {
         <h2 data-reveal>1. Information sent off your device</h2>
 
         <p>
-          There is exactly one feature that transmits anything:{' '}
-          <strong>Settings → Report a bug / Send feedback</strong>. Nothing is
-          sent until you press <strong>Submit</strong>. If you never use it,
+          Two features can transmit something: the bug reports you write, and
+          automatic error reports. Both are your choice. If you use neither,
           Multiverse sends nothing at all.
         </p>
 
-        <p>When you submit a report, the following is included:</p>
+        <h3 data-reveal>Bug reports and feedback you write</h3>
+
+        <p>
+          These are under{' '}
+          <strong>Settings → Report a bug / Send feedback</strong>. Nothing is
+          sent until you press <strong>Submit</strong>. When you submit a report,
+          the following is included:
+        </p>
 
         <div className="table-scroll">
           <table>
@@ -102,6 +108,57 @@ export default function Privacy() {
           serial number, no advertising ID, no <code>ANDROID_ID</code>, no phone
           number, no accounts on the device, no location, and no contents of your
           cloned apps.
+        </p>
+
+        <h3 data-reveal>Automatic error reports, if you agree</h3>
+
+        <p>
+          In versions that have this feature, Multiverse asks once whether it may
+          send a report when something goes wrong. Nothing is collected before you
+          agree, and you can change your answer at any time under{' '}
+          <strong>Settings → Send error reports</strong>. A report includes:
+        </p>
+
+        <ul>
+          <li>
+            the technical error or crash: what failed and where in the code;
+          </li>
+          <li>
+            app version, phone model, Android version and technical details of the
+            device&apos;s state, such as free memory;
+          </li>
+          <li>
+            an installation ID created for these reports, which is not your
+            advertising ID;
+          </li>
+          <li>
+            when the problem concerns a clone,{' '}
+            <strong>
+              the name, package name and version of the app you were cloning
+            </strong>
+            ;
+          </li>
+          <li>
+            which clones you had opened since Multiverse was started.
+          </li>
+        </ul>
+
+        <p>
+          They are used only to find and fix faults. When a cloned app crashes, the
+          text of its error message is left out, because it could hold something
+          you were doing in that app. Your messages, logins and files inside a
+          clone are never part of a report.
+        </p>
+
+        <p>
+          Error reports are processed for the developer by{' '}
+          <a
+            href="https://firebase.google.com/support/privacy"
+            rel="nofollow noopener"
+          >
+            Google Firebase Crashlytics
+          </a>
+          .
         </p>
 
         <h2 data-reveal>2. Information kept only on your device</h2>
@@ -187,7 +244,8 @@ export default function Privacy() {
               <tr>
                 <td>Internet</td>
                 <td>
-                  Cloned apps&apos; own network use, and sending a bug report
+                  Cloned apps&apos; own network use, and sending bug reports and
+                  error reports
                 </td>
               </tr>
               <tr>
@@ -221,7 +279,8 @@ export default function Privacy() {
 
         <ul>
           <li>No user accounts and no sign-in.</li>
-          <li>No analytics, telemetry, crash-reporting SDK or usage tracking.</li>
+          <li>No analytics and no usage tracking.</li>
+          <li>No error reports unless you agree to them.</li>
           <li>No advertising and no advertising identifiers.</li>
           <li>No selling or sharing of personal information with anyone.</li>
           <li>No profile building, and no data used to train anything.</li>
@@ -237,6 +296,11 @@ export default function Privacy() {
           include roughly when you sent it, so it can be found.
         </p>
 
+        <p>
+          Google keeps automatic error reports for 90 days and then deletes them.
+          Turning them off in Settings stops new ones from being sent.
+        </p>
+
         <h2 data-reveal>6. Children</h2>
 
         <p>
@@ -250,8 +314,9 @@ export default function Privacy() {
           Reports are uploaded over HTTPS. The app-lock PIN is stored only as a
           salted hash. Each clone&apos;s data lives in its own directory inside
           the app&apos;s private storage, which Android keeps separate from other
-          apps. No system is perfectly secure — but nothing is stored on a server
-          belonging to the developer, because there is no such server.
+          apps. No system is perfectly secure — but the developer runs no server
+          of their own: bug reports arrive by email, and error reports are held by
+          Google Firebase.
         </p>
 
         <h2 data-reveal>8. Changes to this policy</h2>

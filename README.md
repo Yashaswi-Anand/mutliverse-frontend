@@ -123,12 +123,15 @@ app's behaviour changes, `app/privacy/page.tsx` has to change with it — and th
 Play Console **Data safety** form has to match. A mismatch between the two is a
 common cause of rejection.
 
-Two things in the current build that the policy specifically covers:
+Three things in the app that the policy specifically covers:
 
 - Device diagnostics (app version, package, device model, Android version, ABI)
   are sent with **every** bug report. There is no on-screen toggle, so the policy
   is the only place the user is told — Data safety must mark this **required**.
 - Bug reports are relayed by **FormSubmit**, a third party. Data safety must
   declare data as shared with a third party.
+- Error reports go to **Firebase Crashlytics** from versionCode 11 on, only after
+  the user agrees, and name the app being cloned. Data safety must list crash
+  logs, diagnostics, installed apps and device or other IDs, all **optional**.
 
 Update the "Last updated" date on any page you change.
